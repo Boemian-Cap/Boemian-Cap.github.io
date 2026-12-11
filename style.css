@@ -40,6 +40,9 @@ box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform
 /* 比較のページ */
 .ahead{padding:18px 0 8px}.ahead h1{font-size:clamp(1.45rem,4.2vw,2.05rem);margin:10px 0 6px}
 .pub{font-size:.8rem;color:var(--muted)}.lead{font-size:1.03rem;color:var(--sub);margin:12px 0 0}
+.lm{display:none}.ahead .lead{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.lm:checked+.lead{display:block;-webkit-line-clamp:unset}.lmb{display:inline-block;margin:4px 0 0;font-size:.85rem;color:var(--brand-2);cursor:pointer;text-decoration:underline}
+.lm:checked~.lmb{display:none}
 .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin:22px 0}
 .box>h2,.summary>h2{font-size:1.25rem;margin:0 0 12px}
 .note.top{font-size:.82rem;color:var(--sub);background:var(--bg);border-radius:10px;padding:10px 12px;margin:0 0 14px}.small{font-size:.8rem;color:var(--muted);margin:10px 0 0}
@@ -102,6 +105,7 @@ table.mini.wide thead th{background:var(--brand);color:#fff}
 .faq h3{font-size:1rem;margin:0 0 4px}.faq p{margin:0 0 6px;font-size:.93rem}
 table.pk th{background:var(--warm);color:#7a4a00;width:45%}table.pk td a{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:600;text-decoration:none}
 table.pk td a:hover{color:var(--brand-2)}
+table.pk td .btn{margin:8px 0 0;padding:7px 14px;font-size:.82rem;color:#fff;display:inline-flex}table.pk td .btn:hover{color:#fff}
 @media (max-width:640px){table.mini,table.mini tbody,table.mini tr,table.mini th,table.mini td{display:block;width:100%}
 table.mini tr{display:block;padding:0;margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
 table.mini th,table.mini td{border:0;padding:8px 12px}table.mini td{background:var(--card)!important}}
